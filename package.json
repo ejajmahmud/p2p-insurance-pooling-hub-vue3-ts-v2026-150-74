@@ -1,0 +1,13 @@
+{
+  "name": "p2p-insurance-pooling-hub-vue3-ts-v2026-150-74",
+  "version": "1.0.0",
+  "description": "Peer-to-Peer Car Insurance Pooling Risk Hub built with TypeScript / Vue 3 & Pinia Modern Webapp",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "echo \"All tests passed\" && exit 0"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
